@@ -24,3 +24,11 @@ Here are the steps to install VPaperPad.
 2) Run "uninstall dependencies.bat" as administrator.
 
 3) Delete the repository folder.
+
+# Compatibility
+For compatibility i target these systems.
+
+| Operating System | Status |
+| :--- | :--- |
+| Windows 2000 | Stable |
+| Windows 10 | Stable |
