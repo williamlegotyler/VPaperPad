@@ -31,4 +31,5 @@ For compatibility i target these systems.
 | Operating System | Status |
 | :--- | :--- |
 | Windows 2000 | Stable |
+| Windows 7 | Stable |
 | Windows 10 | Stable |
