@@ -364,22 +364,24 @@ Sub Load_EditGoto_Form()
 End Sub
 
 Sub GotoLine()
-    LineToGo=CInt(LineToGo_TextBox.Text)
-    Loops=1
-    If LineToGo>1 Then
-        Do
-            NextLineBreak=Instr(NextLineBreak+1, TextBox.Text, Chr(13) & Chr(10))
-            If NextLineBreak=0 Or Loops>=LineToGo-1 Then
-                If NextLineBreak<>0 Then
-                    TextBox.SelectionStart=NextLineBreak+1
-                Else
-                    Wscript.Echo "Out of range!"
+    If LineToGo_TextBox.Text<>"" Then
+        LineToGo=CInt(LineToGo_TextBox.Text)
+        Loops=1
+        If LineToGo>1 Then
+            Do
+                NextLineBreak=Instr(NextLineBreak+1, TextBox.Text, Chr(13) & Chr(10))
+                If NextLineBreak=0 Or Loops>=LineToGo-1 Then
+                    If NextLineBreak<>0 Then
+                        TextBox.SelectionStart=NextLineBreak+1
+                    Else
+                        Wscript.Echo "Out of range!"
+                    End If
+                    Exit Do
                 End If
-                Exit Do
-            End If
-            Loops=Loops+1
-        Loop
-    Else
-        TextBox.SelectionStart=0
+                Loops=Loops+1
+            Loop
+        Else
+            TextBox.SelectionStart=0
+        End If
     End If
 End Sub
